@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plan a visit to Asili Kitchen in Mombasa. Contact us to reserve your table and enjoy Kenyan hospitality.">
+    <title>Reservations | Asili Kitchen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Asili Kitchen home"><span class="brand-mark">A</span><span class="brand-name">ASILI <span>KITCHEN</span></span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="about.html">Our Story</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a class="active" aria-current="page" href="reservation.html">Reservations</a><a href="contact.html">Contact</a>
+        </nav>
+        <a class="header-cta" href="reservation.html">Book a table <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+        <section class="page-hero page-hero-reservation">
+            <div class="page-hero-content"><p class="eyebrow light">A PLACE AT THE TABLE</p><h1>Come hungry.<br><em>Leave happy.</em></h1><p>Gather your favourite people. We'll take care of the rest.</p></div>
+        </section>
+        <section class="reservation section-wrap">
+            <div class="reservation-aside">
+                <p class="eyebrow">MAKE IT A MOMENT</p><h2>Let's get<br><em>together.</em></h2>
+                <p>Planning a meal with friends, family or someone special? Get in touch and we'll help make room at the table.</p>
+                <div class="reservation-contact"><span class="eyebrow">PREFER TO CALL?</span><a href="tel:+254704200400">+254 704 200 400</a></div>
+                <img src="images/chapati.jpg" alt="Warm chapati ready to share">
+            </div>
+            <div class="reservation-form-wrap">
+                <h2>Request a reservation</h2>
+                <p class="form-intro">Share a few details and our team will be in touch to confirm your visit.</p>
+                <form action="mailto:info@asilikitchen.com" method="post" enctype="text/plain">
+                    <div class="form-grid">
+                        <label>Your name<input type="text" name="name" autocomplete="name" placeholder="Full name" required></label>
+                        <label>Phone number<input type="tel" name="phone" autocomplete="tel" placeholder="+254 ..." required></label>
+                        <label>Date<input type="date" name="date" required></label>
+                        <label>Time<input type="time" name="time" required></label>
+                        <label class="full-field">Number of guests<select name="guests" required><option value="" selected disabled>Select guests</option><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6+">6 or more guests</option></select></label>
+                        <label class="full-field">Anything else we should know? <span class="optional">(optional)</span><textarea name="requests" rows="4" placeholder="Special requests or occasion"></textarea></label>
+                    </div>
+                    <button class="button button-dark form-submit" type="submit">Send reservation request <span aria-hidden="true">→</span></button>
+                    <p class="form-note">Your reservation is not confirmed until our team gets back to you.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">A</span><span class="brand-name">ASILI <span>KITCHEN</span></span></a><p>The taste of our roots.</p><span class="footer-location">Mombasa, Kenya</span><span class="footer-copy">© 2026 Asili Kitchen</span></footer>
+</body>
+</html>
